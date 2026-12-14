@@ -1,0 +1,14 @@
+[
+  {
+    "url": "images/image1.webp",
+    "orientation": "square"
+  },
+  {
+    "url": "images/image2.webp",
+    "orientation": "square"
+  },
+  {
+    "url": "images/image3.webp",
+    "orientation": "portrait"
+  }
+]
