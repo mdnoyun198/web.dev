@@ -1,14 +1,26 @@
 [
   {
-    "url": "images/image1.webp",
-    "orientation": "square"
-  },
-  {
-    "url": "images/image2.webp",
-    "orientation": "square"
-  },
-  {
-    "url": "images/image3.webp",
+    "url": "/images/image1.webp",
     "orientation": "portrait"
+  },
+  {
+    "url": "/images/image2.webp",
+    "orientation": "landscape"
+  },
+  {
+    "url": "/images/image3.webp",
+    "orientation": "landscape"
+  },
+  {
+    "url": "/images/image4.webp",
+    "orientation": "landscape"
+  },
+  {
+    "url": "/images/image5.webp",
+    "orientation": "square"
+  },
+  {
+    "url": "/images/image6.webp",
+    "orientation": "square"
   }
 ]
